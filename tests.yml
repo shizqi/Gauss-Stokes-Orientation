@@ -1,0 +1,24 @@
+name: CPU tests and package build
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python -m pip install --upgrade pip
+      - run: python -m pip install '.[dev]'
+      - run: python -m pytest -m 'not gpu'
+      - run: python -m build
+      - name: Check wheel installation away from the source tree
+        run: |
+          python -m venv /tmp/gs-wheel-test
+          /tmp/gs-wheel-test/bin/python -m pip install dist/*.whl
+          cd /tmp
+          /tmp/gs-wheel-test/bin/gs-orient --print-config
+          /tmp/gs-wheel-test/bin/python -c "import pathlib, gs_gpu; p=pathlib.Path(gs_gpu.__file__).parent; assert all((p/n).is_file() for n in ['kernels.cu', 'block_kernels.cu', 'tree.cpp'])"

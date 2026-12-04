@@ -1,0 +1,9 @@
+* text=auto
+*.py text eol=lf
+*.cu text eol=lf
+*.cpp text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.xyz text eol=lf
