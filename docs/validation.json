@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-04",
+  "package_version": "0.1.0",
+  "windows": {
+    "passed": 43,
+    "skipped_linux_tree_tests": 2,
+    "deselected_gpu_tests": 7,
+    "python": "3.12.14"
+  },
+  "linux_gpu": {
+    "passed": 52,
+    "failed": 0,
+    "skipped": 0,
+    "pytest_seconds": 31.04,
+    "environment": {
+      "python": "3.12.3",
+      "numpy": "1.26.4",
+      "scipy": "1.15.2",
+      "cupy": "13.3.0",
+      "cuda_runtime": 12090,
+      "gpu": "NVIDIA GeForce RTX 5090"
+    },
+    "nvidia_driver": "570.172.08",
+    "compiler": "g++ 13.3.0"
+  },
+  "installed_source_sha256": {
+    "gauss_stokes/__init__.py": "b0ac62503190bbb29f382000ac6d5834c1f69dcd8c62020333612650b91886c5",
+    "gauss_stokes/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "gauss_stokes/api.py": "08c16aaad85ac3fd3897dd397e4fe796912e4e61c68a32baa15a33dabd7c9b8d",
+    "gauss_stokes/cli.py": "b611e6a86b45ee9279c1bd70883a1a3a0efe6062074d84d233ba02965e4d6f20",
+    "gauss_stokes/config.py": "6fdf30efc24b6d2de7323fa0df5f9364a094b7a01b7f20c060fe85752725e8d7",
+    "gauss_stokes/io.py": "ff92daee637781b9c3ae6c9e4eb25b5d1d0822ae6d520b98cbd490532fd47949",
+    "gauss_stokes/provenance.py": "64ad578797662cf40f190e9f40da393bc3a867daa08f06e86ec5de4722b86f23",
+    "gs_gpu/__init__.py": "1d04c93010a4840d2391853d1818cf98ffbc33770014fb20c286f5b24d655093",
+    "gs_gpu/block_kernels.cu": "646b341c784d13ac557af2f429c30edce24b0db136b1f9459c7792fadf5dd19f",
+    "gs_gpu/cache.py": "2ea1d9f16644017116c56da008e0eed8ba516b7c80a0b760d4a61073901a2ec4",
+    "gs_gpu/kernels.cu": "c43fae813456ac5800bc5c778401342454077ec655d694ec66cecfd29034f00a",
+    "gs_gpu/lsqr.py": "0a3c7483471a4816cb83f7ad63edbf5bdeb76acfba89d00b709b74067d96ba1a",
+    "gs_gpu/operator.py": "74af1b9832f7ee68b7e0d2468a023c59213129ae270abb77cca7702e35cf0d33",
+    "gs_gpu/preconditioners.py": "c88c6a349e55d0bef3a1b829bf1a27397ec0cc363333841b58c91a8c899c1673",
+    "gs_gpu/tree.cpp": "00b25610ebaca064b03ff2d5ed570d64099e61bd124fba187d0480c1295b03eb",
+    "gs_gpu/tree.py": "ea08cf0157288542832246eafc1c2e472bedab5406eb060dcee3eb802d3ed09f"
+  },
+  "profiles": {
+    "fast": {
+      "iterations": 5,
+      "converged": true,
+      "invalid_normals": 0,
+      "input_points": 256
+    },
+    "strict": {
+      "iterations": 8,
+      "converged": true,
+      "invalid_normals": 0,
+      "input_points": 256
+    },
+    "noise025": {
+      "iterations": 8,
+      "converged": true,
+      "invalid_normals": 0,
+      "input_points": 256
+    },
+    "noise05": {
+      "iterations": 9,
+      "converged": true,
+      "invalid_normals": 0,
+      "input_points": 256
+    }
+  },
+  "reconstruction": {
+    "version": "18.76",
+    "serial_checks": [
+      {
+        "depth": 6,
+        "parallel": 2,
+        "returncode": 0,
+        "seconds": 0.7827817462384701,
+        "mesh_validation_returncode": 0,
+        "mesh": {
+          "vertices": 4026,
+          "faces": 8048,
+          "finite": true
+        }
+      },
+      {
+        "depth": 10,
+        "parallel": 2,
+        "returncode": 0,
+        "seconds": 1.8049271889030933,
+        "mesh_validation_returncode": 0,
+        "mesh": {
+          "vertices": 4026,
+          "faces": 8048,
+          "finite": true
+        }
+      }
+    ],
+    "earlier_checks": [
+      {
+        "depth": 10,
+        "parallel": 0,
+        "timeout_seconds": 360
+      },
+      {
+        "depth": 6,
+        "parallel": 0,
+        "timeout_seconds": 60
+      }
+    ],
+    "note": "This build rejects --threads; release documentation uses --parallel 2 (serial)."
+  },
+  "scope": "Installation and synthetic functional checks only; not a full-dataset rerun or a timing benchmark."
+}

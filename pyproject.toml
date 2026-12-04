@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gauss-stokes-orientation"
+version = "0.1.0"
+description = "Matrix-free GPU Gauss-Stokes orientation of unorganized point clouds"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT AND BSD-3-Clause"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+authors = [{name = "Zuoqiang Shi"}]
+dependencies = ["numpy>=1.26,<3", "scipy>=1.11,<2"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering",
+]
+
+[project.optional-dependencies]
+cuda12 = ["cupy-cuda12x>=13.3,<14"]
+dev = ["pytest>=8", "build>=1.2"]
+
+[project.scripts]
+gs-orient = "gauss_stokes.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+gs_gpu = ["*.cu", "*.cpp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = ["gpu: requires a working CUDA GPU and CuPy (enable with GS_RUN_GPU_TESTS=1)"]

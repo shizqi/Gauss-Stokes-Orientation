@@ -1,0 +1,47 @@
+{
+  "source": "Frozen grouped-reuse GS implementation used in the 2026-12-04 full-model study",
+  "line_endings": "LF",
+  "files": [
+    {
+      "release_file": "src/gs_gpu/operator.py",
+      "upstream_sha256_lf": "3fe7f677904b227361d6f6aa53841c3b84c6d6193d3519530d266cc2f73d903e",
+      "changes": "Only the CuPy cache location changes to a user-writable directory."
+    },
+    {
+      "release_file": "src/gs_gpu/tree.py",
+      "upstream_sha256_lf": "c031c09d579b3f35423d838e2feddc621bbf0f96b52182016b73284d686c7dea",
+      "changes": "Only the C++ build cache location changes to a user-writable directory."
+    },
+    {
+      "release_file": "src/gs_gpu/tree.cpp",
+      "upstream_sha256_lf": "00b25610ebaca064b03ff2d5ed570d64099e61bd124fba187d0480c1295b03eb",
+      "changes": "Unchanged, with LF line endings."
+    },
+    {
+      "release_file": "src/gs_gpu/kernels.cu",
+      "upstream_sha256_lf": "c43fae813456ac5800bc5c778401342454077ec655d694ec66cecfd29034f00a",
+      "changes": "Unchanged, with LF line endings."
+    },
+    {
+      "release_file": "src/gs_gpu/lsqr.py",
+      "upstream_sha256_lf": "0a3c7483471a4816cb83f7ad63edbf5bdeb76acfba89d00b709b74067d96ba1a",
+      "changes": "Unchanged, with LF line endings."
+    },
+    {
+      "release_file": "src/gs_gpu/preconditioners.py",
+      "upstream_sha256_lf": "8940a9f152d655bc8fcbe318282aebdf178c3477cabc6024a99962e9f13cdc15",
+      "changes": "Only the bundled kernels.cu lookup changes to its installed package location."
+    },
+    {
+      "release_file": "src/gs_gpu/block_kernels.cu",
+      "upstream_sha256_lf": "646b341c784d13ac557af2f429c30edce24b0db136b1f9459c7792fadf5dd19f",
+      "changes": "Unchanged, with LF line endings."
+    }
+  ],
+  "omitted": [
+    "legacy command-line driver",
+    "adaptive-width experimental backend",
+    "legacy I/O and provenance wrappers"
+  ],
+  "new": "Public API, CLI, input/output checks, configuration, documentation, examples and packaging."
+}

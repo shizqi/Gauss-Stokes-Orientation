@@ -1,0 +1,16 @@
+{
+  "c": 0.03,
+  "k": 4,
+  "beta": 1.5888351932166398,
+  "backend": "tree",
+  "theta": 0.25,
+  "leaf_size": 32,
+  "max_depth": 16,
+  "max_pairs": 64000000,
+  "dtype": "float32",
+  "preconditioner": "jacobi",
+  "atol": 0.0001,
+  "btol": 0.0001,
+  "max_iters": 100,
+  "residual_corrections": 8
+}

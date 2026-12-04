@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying manuscript."
+type: software
+title: "Gauss-Stokes point-cloud orientation"
+version: 0.1.0
+date-released: 2026-12-04
+authors:
+  - family-names: Shi
+    given-names: Zuoqiang
+    affiliation: "Yau Mathematical Sciences Center, Tsinghua University"
+license:
+  - MIT
+  - BSD-3-Clause
+preferred-citation:
+  type: unpublished
+  title: "A Gauss-Stokes boundary integral framework for consistent surface orientation"
+  authors:
+    - family-names: Shi
+      given-names: Zuoqiang
+  year: 2026
+  notes: "Manuscript. Publication metadata should be updated when available."

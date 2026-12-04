@@ -1,0 +1,183 @@
+{
+  "algorithm": "SHA-256",
+  "line_endings": "LF",
+  "note": "Repository files only; this manifest excludes itself.",
+  "files": {
+    ".gitattributes": {
+      "bytes": 155,
+      "sha256": "23d795ee8c3ca4392da14799c8daf845d3af2bc8a764faaee320c2e56817be5e"
+    },
+    ".github/workflows/tests.yml": {
+      "bytes": 963,
+      "sha256": "075957bec037558558c84c74cd5055721fd31d4a395919776bddfaee6db44acb"
+    },
+    ".gitignore": {
+      "bytes": 192,
+      "sha256": "1272721a540cb57d60b3c28349c7caa05405d7ff3f074904b61f1922a0c1b39b"
+    },
+    "CITATION.cff": {
+      "bytes": 646,
+      "sha256": "7b362e8ca1b9a045c3b03b234a44f00731f66addc017c72052881af197c03ae9"
+    },
+    "configs/fast.json": {
+      "bytes": 294,
+      "sha256": "9b213c4025455b7dd1e406bf773425a281a802accee2246143f0232cf803f9ef"
+    },
+    "configs/noise025.json": {
+      "bytes": 281,
+      "sha256": "825b713c00e9597080354ee4e6d714a727a2c92f26776ebd51092d1ca6cea7df"
+    },
+    "configs/noise05.json": {
+      "bytes": 295,
+      "sha256": "d6e9d3554e27f00b8e710922ffe69ef235aaff7f2b440e3e916bac08c7a0f612"
+    },
+    "configs/strict.json": {
+      "bytes": 293,
+      "sha256": "579404d4a10fdbe137f1f65bf4b7122b587de5c0b4447fd0a1a4e12939180673"
+    },
+    "docs/PARAMETERS.md": {
+      "bytes": 4922,
+      "sha256": "6593b862abfec2b8de1da2500321022f7f03300e3d1c9e2faf61c0e11a3003df"
+    },
+    "docs/PROVENANCE.md": {
+      "bytes": 2106,
+      "sha256": "1b074790ebaa92c111dc53ab1055134358cede21558d94797664d571012cbaf8"
+    },
+    "docs/RECONSTRUCTION.md": {
+      "bytes": 1529,
+      "sha256": "9e5a508681f710f22cc5592fa0da35781ca943edd36798ec405e1b0e5e63960c"
+    },
+    "docs/upstream-source.json": {
+      "bytes": 1961,
+      "sha256": "9fb41feb5efb76546f4737645784a8b1a2419401f839ff4b1973ed0bee801b44"
+    },
+    "docs/validation.json": {
+      "bytes": 3674,
+      "sha256": "1046024f49e79e746d421e56a55079f08464ba17bb4963684f483eddc5cc4da1"
+    },
+    "docs/VALIDATION.md": {
+      "bytes": 3897,
+      "sha256": "909442c84e6a2f111c0e33015a799fd00f5460c30db0371d22f93603a12d5f23"
+    },
+    "examples/make_sphere.py": {
+      "bytes": 1003,
+      "sha256": "acf1b88a8eb2a06819d1de024b7cb0f1d5a4ace1f83f805acc0e9fb4a8a3b0ce"
+    },
+    "examples/sphere.xyz": {
+      "bytes": 13419,
+      "sha256": "70f002390acdd8b559e937d56485f18a53762a933622cebc142b3cd1e5091c19"
+    },
+    "LICENSE": {
+      "bytes": 1069,
+      "sha256": "009f815c6efac462522cf67615d3655038f769bdec396b1203fffd0f8dd2b07f"
+    },
+    "MANIFEST.in": {
+      "bytes": 330,
+      "sha256": "286f98a7379a7e9a2dd635ead70d727a35d505617ab71a968b79b67da3569eeb"
+    },
+    "pyproject.toml": {
+      "bytes": 1101,
+      "sha256": "512406fb3ada4212e12037b1b063082511993ccf03bd022b6f33149655e07b26"
+    },
+    "README.md": {
+      "bytes": 7293,
+      "sha256": "0ff7c2656634e0b13f251e924a5f35e76198655f795e3350d29a7afab5d09507"
+    },
+    "README.zh-CN.md": {
+      "bytes": 3531,
+      "sha256": "d7fa6487e51ebb8273a4b5bed7614bfc7801ef556589929fc59925bf6d12e6c5"
+    },
+    "src/gauss_stokes/__init__.py": {
+      "bytes": 371,
+      "sha256": "b0ac62503190bbb29f382000ac6d5834c1f69dcd8c62020333612650b91886c5"
+    },
+    "src/gauss_stokes/__main__.py": {
+      "bytes": 48,
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+    },
+    "src/gauss_stokes/api.py": {
+      "bytes": 5067,
+      "sha256": "08c16aaad85ac3fd3897dd397e4fe796912e4e61c68a32baa15a33dabd7c9b8d"
+    },
+    "src/gauss_stokes/cli.py": {
+      "bytes": 4397,
+      "sha256": "b611e6a86b45ee9279c1bd70883a1a3a0efe6062074d84d233ba02965e4d6f20"
+    },
+    "src/gauss_stokes/config.py": {
+      "bytes": 2847,
+      "sha256": "6fdf30efc24b6d2de7323fa0df5f9364a094b7a01b7f20c060fe85752725e8d7"
+    },
+    "src/gauss_stokes/io.py": {
+      "bytes": 6318,
+      "sha256": "ff92daee637781b9c3ae6c9e4eb25b5d1d0822ae6d520b98cbd490532fd47949"
+    },
+    "src/gauss_stokes/provenance.py": {
+      "bytes": 1372,
+      "sha256": "64ad578797662cf40f190e9f40da393bc3a867daa08f06e86ec5de4722b86f23"
+    },
+    "src/gs_gpu/__init__.py": {
+      "bytes": 281,
+      "sha256": "1d04c93010a4840d2391853d1818cf98ffbc33770014fb20c286f5b24d655093"
+    },
+    "src/gs_gpu/block_kernels.cu": {
+      "bytes": 3492,
+      "sha256": "646b341c784d13ac557af2f429c30edce24b0db136b1f9459c7792fadf5dd19f"
+    },
+    "src/gs_gpu/cache.py": {
+      "bytes": 518,
+      "sha256": "2ea1d9f16644017116c56da008e0eed8ba516b7c80a0b760d4a61073901a2ec4"
+    },
+    "src/gs_gpu/kernels.cu": {
+      "bytes": 12581,
+      "sha256": "c43fae813456ac5800bc5c778401342454077ec655d694ec66cecfd29034f00a"
+    },
+    "src/gs_gpu/lsqr.py": {
+      "bytes": 4449,
+      "sha256": "0a3c7483471a4816cb83f7ad63edbf5bdeb76acfba89d00b709b74067d96ba1a"
+    },
+    "src/gs_gpu/operator.py": {
+      "bytes": 14755,
+      "sha256": "74af1b9832f7ee68b7e0d2468a023c59213129ae270abb77cca7702e35cf0d33"
+    },
+    "src/gs_gpu/preconditioners.py": {
+      "bytes": 7452,
+      "sha256": "c88c6a349e55d0bef3a1b829bf1a27397ec0cc363333841b58c91a8c899c1673"
+    },
+    "src/gs_gpu/tree.cpp": {
+      "bytes": 5659,
+      "sha256": "00b25610ebaca064b03ff2d5ed570d64099e61bd124fba187d0480c1295b03eb"
+    },
+    "src/gs_gpu/tree.py": {
+      "bytes": 3084,
+      "sha256": "ea08cf0157288542832246eafc1c2e472bedab5406eb060dcee3eb802d3ed09f"
+    },
+    "tests/conftest.py": {
+      "bytes": 557,
+      "sha256": "d993e7342e7891a880d6bb8c4c3c481b7476b58141fd8ac498ed0cd9775c0f56"
+    },
+    "tests/test_cli.py": {
+      "bytes": 1363,
+      "sha256": "a02d66775076e8e95cc4566b20d4e861a9948248d216986f4a97b0da40109d42"
+    },
+    "tests/test_config.py": {
+      "bytes": 2269,
+      "sha256": "f42f48e3a98e8119c98a0fa20222108a113d43714583b746ac6d6e136f3c060b"
+    },
+    "tests/test_gpu.py": {
+      "bytes": 5043,
+      "sha256": "d6048f16cdb921959b5d7a29044ed9e900005ac9bf9a8d0f1c5767d233f90ff3"
+    },
+    "tests/test_io.py": {
+      "bytes": 4818,
+      "sha256": "ed01e438ab2022fbf24aab68e10ed59a64c91bb4e5067afa1e031f3e8fffecce"
+    },
+    "tests/test_tree.py": {
+      "bytes": 933,
+      "sha256": "c972b0367b82c5412d59e8c23dfc75f442bd34ca55c638cc47cc54fa24cfb560"
+    },
+    "THIRD_PARTY_NOTICES.md": {
+      "bytes": 1851,
+      "sha256": "1e3115c73bcf7bd096595366c35f2ebdb35f42e05baa22b768760c9f5faa09d7"
+    }
+  }
+}
